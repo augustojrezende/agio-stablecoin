@@ -122,3 +122,18 @@ Todas as regressões: MQO com erros de Newey-West (5 defasagens), mesmos control
 | V6 | Soma −0,080 (p < 0,001; Holm 0,002). |
 
 Nenhum desses resultados é confirmação: a confirmação depende só da validação.
+
+## Adendo 3 (03/12/2026, antes de qualquer análise de dados da validação)
+
+**Motivo.** A revisão mensal de eventos mostrou que o critério regulatório ("norma do BC sobre criptoativos") é amplo demais para ser aplicado sem julgamento: entre dez/2025 e set/2026 o BC publicou pelo menos 12 resoluções ligadas a ativos virtuais, várias de contabilidade, organização interna ou reporte técnico. A lista da descoberta incluiu só parte delas. Este adendo fixa um critério objetivo antes de qualquer análise de dados posteriores a 30/10/2026. A classificação de cada norma está em `decisoes.md` (03/12/2026).
+
+**R1. Critério regulatório (substitui "norma do BC sobre criptoativos" para a validação).** Entra como evento regulatório a norma do BC (resolução ou instrução normativa) que altera:
+- (a) quem pode prestar serviços com ativos virtuais no Brasil (autorização, proibição, prazo de encerramento);
+- (b) como residentes podem comprar, vender ou usar criptoativos e stablecoins, inclusive em câmbio e pagamentos internacionais;
+- (c) a ligação das prestadoras com o mercado de câmbio.
+
+A data do evento é a da publicação. Também entra a data de vigência ou de início da obrigação, quando ela muda o acesso ou o uso, e os adiamentos dessas obrigações. Ficam de fora normas de contabilidade, de organização interna do BC, de prazos operacionais, de prevenção a fraude e lavagem de dinheiro e de reporte técnico sem efeito sobre acesso ou uso. Quando a hora da publicação não for conhecida, o evento conta no próprio dia.
+
+**R2. Descoberta.** A lista da descoberta (`congelamento-v2`) não muda. As normas da descoberta que passam no critério R1 e não estão na lista entram só numa análise de sensibilidade (`scripts/sensibilidade_regulatorio.py`), com dados até 30/10/2026, e o resultado é registrado em `decisoes.md`. Eventos regulatórios não entram na V1 (que usa só eventos fiscais e políticos contra externos); afetam a V2 e, pela marcação de sobreposições, a lista sem sobrepostos.
+
+**R3. O que não muda.** Hipóteses, testes, regras de decisão e os demais critérios de eventos continuam os do pré-registro e dos adendos 1 e 2.

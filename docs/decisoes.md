@@ -325,3 +325,37 @@ Revisão mensal, feita antes de qualquer análise de dados da validação (pré-
 
 **A conferir no fechamento da lista:** o prazo do relatório do 5º bimestre (22/11/2026) cai num domingo e o dia útil anterior, 20/11, foi feriado (Consciência Negra). O calendário da PTAX resolve a data do evento, mas a data efetiva de publicação deve ser conferida.
 
+## 2026-12-03 — Critério regulatório (adendo 3) e normas fora da lista da descoberta
+
+- **O que aconteceu:** na revisão de eventos de nov/2026 apareceu que as Res. BCB 588 e 589 não estavam na lista da descoberta. A revisão das normas do BC de 2020 a 2026 mostrou que não é um caso isolado: a categoria regulatória da descoberta ficou incompleta em relação ao critério escrito, que era amplo demais. Fontes: listas de resoluções do BC em cadoc.ai (2025 e 2026) e as notícias citadas abaixo.
+- **Decisão (aprovada pelo pesquisador):** adendo 3 ao pré-registro, com critério objetivo (R1); lista da descoberta mantida; análise de sensibilidade na descoberta (R2).
+- **Efeito possível:** nenhum nas regressões (V3, V4, V6) nem na V1 (eventos regulatórios não entram nos grupos doméstico e externo). Na V2 e na lista sem sobrepostos, uma norma nova pode tornar sobreposto um evento antes isolado. Como a permutação exclui ±10 dias úteis em torno de cada evento, os p-valores de todos os grupos podem mudar um pouco.
+
+**Classificação das normas (critério R1):**
+
+| Norma | Data | Classificação |
+| --- | --- | --- |
+| Res. 519, 520 e 521 | 10/11/2025 | Entra; já na lista |
+| Res. 535 | 16/12/2025 | Fora: organização interna do BC |
+| Res. 549 | 19/02/2026 | Fora: prazo máximo do BC para decidir autorizações (prazo operacional) |
+| Res. 550 | 26/02/2026 | Fora: contabilidade |
+| Res. 552 e 553 | 03/03/2026 | Fora: inclui as prestadoras em normas prudenciais, contábeis, de conduta e de sigilo; não muda quem pode operar |
+| Res. 561 | 30/04/2026 (vigência 01/10/2026) | **Entra (b):** proíbe ativos virtuais, inclusive stablecoins, na liquidação do eFX. Fora da lista: entra na sensibilidade |
+| Res. 569 | 19/05/2026 | Fora: dados sobre fraude |
+| Res. 574 | 18/06/2026 | Entra (c), adiamento; já na lista |
+| Res. 580 | 01/07/2026 | Fora: classificação prudencial (segmento S4) |
+| IN 756 | 02/07/2026 | Fora: cronograma de reporte técnico (alinha à Res. 574) |
+| Res. 584 | 07/08/2026 | Fora: controles contra fraude |
+| Res. 588 | 23/09/2026 | Fora: comunicação ao Coaf (revogada depois) |
+| Res. 589 | 23/09/2026 (vigência 01/10/2026; vedação em 06/11/2026) | **Entra (a):** vedação a operar com prestadoras não autorizadas e prazo de encerramento. Fora da lista: entra na sensibilidade |
+| Res. 591 | 30/09/2026 | Fora: comunicação ao Coaf |
+| IN 704, fim do prazo de pedido de autorização | 30/10/2026 | Entraria (a), mas cai no último dia da descoberta e a janela −1 a +3 atravessa para a validação. Fica fora das duas listas, para não misturar amostras |
+
+**Eventos da sensibilidade (`scripts/sensibilidade_regulatorio.py`):** 30/04/2026 (Res. 561), 23/09/2026 (Res. 589) e 01/10/2026 (vigência das duas). Hora de publicação desconhecida: contam no próprio dia (R1).
+
+**Validação:** o critério R1 confirma os eventos já registrados de 03/11/2026 (c) e 06/11/2026 (a).
+
+**Pendente:** rodar `python scripts/sensibilidade_regulatorio.py` no Mac e registrar aqui o resultado.
+
+Fontes: [cadoc.ai, Resoluções BCB 2026](https://cadoc.ai/normas/resolucao-bcb/2026), [cadoc.ai, Resoluções BCB 2025](https://cadoc.ai/normas/resolucao-bcb/2025), [Res. 561 (The Block)](https://www.theblock.co/news/macro/2026-05-01-brazil-central-bank-prohibits-crypto-use-in-regulated-cross-border-payments-under-new-fx-rules-399713), [Res. 588 e 589 (TI Inside)](https://tiinside.com.br/23/09/2026/bc-aprimora-regras-relativas-a-prestacao-de-servicos-de-ativos-virtuais/), [Res. 552 e 553 (Compliasset)](https://www.compliasset.com/alerta/bcb-inclui-prestadoras-de-servicos-de-ativos-virtuais-em-normas-prudenciais-e-contabeis/), [Res. 580 (Okai)](https://okai.com.br/banco-central/documentos/2026-07-01/resolucao-bcb-n-580), [IN 704 e prazo de 30/10 (Capital Aberto)](https://capitalaberto.com.br/regulacao/2026/10/prazo-do-bc-aperta-cerco-sobre-ativos-virtuais).
+
