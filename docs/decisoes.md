@@ -355,7 +355,21 @@ Revisão mensal, feita antes de qualquer análise de dados da validação (pré-
 
 **Validação:** o critério R1 confirma os eventos já registrados de 03/11/2026 (c) e 06/11/2026 (a).
 
-**Pendente:** rodar `python scripts/sensibilidade_regulatorio.py` no Mac e registrar aqui o resultado.
+**Resultado da sensibilidade** (dados até 30/10/2026; a lista congelada reproduz os números da descoberta):
+
+| Medida | Lista congelada | Com as normas do adendo 3 |
+| --- | --- | --- |
+| Eventos (com CAR válido) | 154 | 157 |
+| Isolados (com CAR válido) | 60 (32 domésticos, 14 externos) | 59 (31 domésticos, 14 externos) |
+| V2: negócios, todos os eventos (p) | 0,631 | 0,629 |
+| Ágio anormal, todos os eventos | −0,175 (p = 0,36) | −0,180 (p = 0,34) |
+| Isolados, domésticos − externos, ágio anormal | +0,838 (p = 0,043) | +0,838 (p = 0,046) |
+| Isolados, domésticos − externos, ágio ajustado | +0,855 (p = 0,031) | +0,869 (p = 0,031) |
+| V5: externos isolados, ágio ajustado | −0,671 (p = 0,024) | −0,671 (p = 0,030) |
+
+- **Único evento que deixa de ser isolado:** o primeiro turno de 05/10/2026, que fica na janela da vigência de 01/10/2026.
+- **Conclusão:** acrescentar as normas que faltavam não muda nenhuma conclusão da descoberta; as diferenças estão na terceira casa decimal. A incompletude da categoria regulatória fica registrada como limitação, com esta tabela como evidência.
+- Rodado em 03/12/2026 a partir dos arquivos tratados da descoberta (até 30/10/2026). Para conferir no Mac: `python scripts/sensibilidade_regulatorio.py`.
 
 Fontes: [cadoc.ai, Resoluções BCB 2026](https://cadoc.ai/normas/resolucao-bcb/2026), [cadoc.ai, Resoluções BCB 2025](https://cadoc.ai/normas/resolucao-bcb/2025), [Res. 561 (The Block)](https://www.theblock.co/news/macro/2026-05-01-brazil-central-bank-prohibits-crypto-use-in-regulated-cross-border-payments-under-new-fx-rules-399713), [Res. 588 e 589 (TI Inside)](https://tiinside.com.br/23/09/2026/bc-aprimora-regras-relativas-a-prestacao-de-servicos-de-ativos-virtuais/), [Res. 552 e 553 (Compliasset)](https://www.compliasset.com/alerta/bcb-inclui-prestadoras-de-servicos-de-ativos-virtuais-em-normas-prudenciais-e-contabeis/), [Res. 580 (Okai)](https://okai.com.br/banco-central/documentos/2026-07-01/resolucao-bcb-n-580), [IN 704 e prazo de 30/10 (Capital Aberto)](https://capitalaberto.com.br/regulacao/2026/10/prazo-do-bc-aperta-cerco-sobre-ativos-virtuais).
 

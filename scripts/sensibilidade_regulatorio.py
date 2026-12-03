@@ -113,8 +113,9 @@ def main() -> None:
     destino.parent.mkdir(parents=True, exist_ok=True)
     saida.to_csv(destino, index=False)
 
-    mudou = ampliada[(ampliada["sobreposto"] == "sim")
-                     & ampliada["descricao"].isin(congelada.loc[congelada["sobreposto"] == "nao", "descricao"])]
+    chave = lambda df: pd.to_datetime(df["data"]).dt.strftime("%Y-%m-%d") + "|" + df["descricao"]
+    isolados_antes = set(chave(congelada[congelada["sobreposto"] == "nao"]))
+    mudou = ampliada[(ampliada["sobreposto"] == "sim") & chave(ampliada).isin(isolados_antes)]
     pd.set_option("display.width", 200)
     print(f"Eventos: congelada {len(congelada)}, com normas {len(ampliada)}.")
     print(f"Isolados: congelada {(congelada['sobreposto'] == 'nao').sum()}, "
