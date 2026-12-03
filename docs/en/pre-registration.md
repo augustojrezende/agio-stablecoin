@@ -124,3 +124,18 @@ All regressions: OLS with Newey-West errors (5 lags), same controls as in the di
 | V6 | Sum −0.080 (p < 0.001; Holm 0.002). |
 
 None of these results is a confirmation: confirmation depends only on the validation.
+
+## Addendum 3 (03/12/2026, before any analysis of validation data)
+
+**Reason.** The monthly event review showed that the regulatory criterion ("Central Bank rule on crypto assets") is too broad to apply without judgement: between Dec/2025 and Sep/2026 the Central Bank issued at least 12 resolutions related to virtual assets, several on accounting, internal organisation or technical reporting. The discovery list included only some of them. This addendum fixes an objective criterion before any analysis of data after 30/10/2026. The classification of each rule is in `decisoes.md` (03/12/2026).
+
+**R1. Regulatory criterion (replaces "Central Bank rule on crypto assets" for the validation).** A Central Bank rule (resolution or normative instruction) enters as a regulatory event when it changes:
+- (a) who may provide virtual-asset services in Brazil (authorisation, prohibition, wind-down deadline);
+- (b) how residents may buy, sell or use crypto assets and stablecoins, including in foreign exchange and international payments;
+- (c) the link between providers and the foreign exchange market.
+
+The event date is the publication date. The effective date or start of an obligation also enters when it changes access or use, as do postponements of those obligations. Rules on accounting, internal organisation, operational deadlines, fraud and money-laundering prevention, and technical reporting with no effect on access or use are excluded. When the publication time is unknown, the event counts on that same day.
+
+**R2. Discovery.** The discovery list (`congelamento-v2`) does not change. Discovery-period rules that meet R1 and are not on the list enter only a sensitivity analysis (`scripts/sensibilidade_regulatorio.py`), with data up to 30/10/2026, and the result is recorded in `decisoes.md`. Regulatory events do not enter V1 (which uses only fiscal and political events against external ones); they affect V2 and, through overlap marking, the non-overlapping list.
+
+**R3. What does not change.** Hypotheses, tests, decision rules and the other event criteria remain those of the pre-registration and addenda 1 and 2.
