@@ -301,3 +301,27 @@ Fontes: [Resolução 574](https://www.letsmoney.com.br/noticias/bc-adia-novembro
 - **Decisão:** nenhuma série é trocada e nenhum método muda, então não há adendo (pré-registro, "Coleta durante a validação" e P4). A mudança de composição fica registrada aqui e entra como limitação no texto.
 - **Acompanhamento:** a coleta continua tentando o Mercado Bitcoin toda semana. Se voltar, os dias recuperados entram normalmente e isso é registrado aqui. Não haverá tentativa de contornar o bloqueio (proxy ou troca de identificação).
 
+## 2026-12-03 — Eventos não agendados de nov/2026 (validação)
+
+Revisão mensal, feita antes de qualquer análise de dados da validação (pré-registro, "Eventos da validação"; adendo 2, P4).
+
+**Incluídos em `scripts/montar_eventos.py`:**
+
+- **11/11/2026, fiscal (não agendado):** o governo apresenta na Comissão Mista de Orçamento o ajuste fiscal de 2027 (trava de 2% real no crescimento do gasto, corte linear de 10% em incentivos, limite ao uso de créditos tributários; PLP a ser apresentado no Senado). Critério: anúncio de mudança nas regras fiscais. A primeira notícia saiu às 17h04, depois da janela da PTAX, então a data do evento é 12/11/2026. Fonte: Correio da Manhã, 11/11/2026, 17h04.
+- **03/11/2026, regulatório (agendado):** começa o reporte ao BC das operações com ativos virtuais no câmbio (Res. BCB 521, com o prazo da Res. BCB 574). Mesmo tratamento das datas de vigência de 02/02/2026 e 04/05/2026.
+- **06/11/2026, regulatório (agendado):** passa a valer a vedação a que instituições autorizadas operem com prestadoras de ativos virtuais não autorizadas (Res. BCB 520, art. 91, com a redação da Res. BCB 589).
+
+**Considerados e não incluídos:**
+
+- Aprovação do ajuste pelo Senado e votação na Câmara (23/11): são etapas da mesma medida de 11/11. A descoberta registrou só o anúncio de cada medida (por exemplo, o arcabouço em 30/03/2023), não a tramitação.
+- Dúvidas sobre a equipe do Ministério da Fazenda (16 e 17/11): não é mudança de regra fiscal.
+- Inflação dos EUA acima do esperado (10/11), ata do Fed (18/11) e queda das ações de tecnologia (16 e 19/11): divulgações periódicas e movimentos de mercado. A descoberta não incluiu divulgações de inflação nem atas, só choques externos amplos (iene em 2024, tarifas, guerra no Irã).
+
+**Omissão encontrada na descoberta (sem mudança):** as Resoluções BCB 588 e 589 (de 23/09/2026, publicadas em 25/09/2026) são normas do BC sobre criptoativos e atenderiam ao critério, mas não entraram na lista da descoberta. Não foram acrescentadas, para não alterar a lista congelada (`congelamento-v2`). Ficam registradas como limitação. A vedação que a Res. 589 colocou em vigor em 06/11/2026 entra na validação, acima.
+
+**O que não muda:** `FIM_DADOS` continua em 30/10/2026. O script antigo e o novo geram a mesma lista da descoberta, e `dados/manual/eventos.csv` não muda (mesmo hash). 62 testes passam e 2 são pulados sem dados.
+
+**Hash novo de `montar_eventos.py`:** `0504a1316682464c990baf393d7688ba2754072cb5f49fb526f987e398d97f82`.
+
+**A conferir no fechamento da lista:** o prazo do relatório do 5º bimestre (22/11/2026) cai num domingo e o dia útil anterior, 20/11, foi feriado (Consciência Negra). O calendário da PTAX resolve a data do evento, mas a data efetiva de publicação deve ser conferida.
+

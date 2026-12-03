@@ -53,6 +53,7 @@ Inclusão de calendários da validação, registrada em `decisoes.md`. A versão
 | Data | Arquivo | SHA-256 novo | Motivo |
 | --- | --- | --- | --- |
 | 07/11/2026 | `scripts/montar_eventos.py` | `34c1a45cd5747c70ff242cafc98bef2690eb21da4a07f2d59fb6809d551f5e5d` | Copom e Fed de nov/dez 2026 e 2027; fiscais por regra de 2027. `eventos.csv` não muda |
+| 03/12/2026 | `scripts/montar_eventos.py` | `0504a1316682464c990baf393d7688ba2754072cb5f49fb526f987e398d97f82` | Eventos de nov/2026: ajuste fiscal de 11/11 e vigências regulatórias de 03/11 e 06/11. `eventos.csv` não muda |
 
 ## Dependências
 
