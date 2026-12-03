@@ -89,6 +89,9 @@ NAO_AGENDADOS = [
      "https://www.poder360.com.br/poder-internacional/trump-anuncia-tarifa-de-50-para-produtos-do-brasil/"),
     ("2026-03-16", False, "externo", "Guerra no Irã: juros futuros disparam e Tesouro faz recompra recorde de títulos",
      "https://investidor10.com.br/noticias/tesouro-recompra-r-12-bi-em-titulos-publicos-na-tentativa-de-conter-alta-dos-juros-119237/"),
+    # Validação (registrado em 03/12/2026; ver decisoes.md). Primeira notícia às 17h04, depois da janela da PTAX.
+    ("2026-11-11", True, "fiscal", "Governo apresenta na CMO o ajuste fiscal de 2027 (trava de 2% real no gasto, corte de incentivos; PLP no Senado)",
+     "https://www.correiodamanha.com.br/politica/2026/11/334385-governo-prepara-ajuste-de-ate-rs-60-bilhoes-no-orcamento-de-2027.html"),
 ]
 
 # Eventos agendados com data fixa conhecida: (data_anuncio, depois_da_janela, tipo, descrição, fonte)
@@ -105,6 +108,11 @@ OUTROS_AGENDADOS = [
      "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/bancario-seguros-e-financeiro-ij/bcb-regulamenta-o-mercado-de-ativos-virtuais-no-brasil"),
     ("2026-05-04", False, "regulatorio", "Início previsto das obrigações de informação da Resolução BCB 521",
      "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/bancario-seguros-e-financeiro-ij/bcb-regulamenta-o-mercado-de-ativos-virtuais-no-brasil"),
+    # Validação (registrado em 03/12/2026; ver decisoes.md).
+    ("2026-11-03", False, "regulatorio", "Começa o reporte ao BC das operações com ativos virtuais no câmbio (Res. BCB 521, prazo da Res. BCB 574)",
+     "https://blueconsult.com.br/pix-exchange-estrangeira-depois-06-11/"),
+    ("2026-11-06", False, "regulatorio", "Passa a valer a vedação a operações com prestadoras de ativos virtuais não autorizadas (Res. BCB 520, art. 91, redação da Res. BCB 589)",
+     "https://blueconsult.com.br/pix-exchange-estrangeira-depois-06-11/"),
 ]
 REGULATORIOS_NAO_AGENDADOS = [
     ("2025-11-10", False, "regulatorio", "Banco Central publica as normas de ativos virtuais e stablecoins (Resoluções 519, 520 e 521)",
